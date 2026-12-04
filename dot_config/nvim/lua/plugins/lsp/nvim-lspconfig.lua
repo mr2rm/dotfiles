@@ -348,6 +348,7 @@ return { -- LSP Configuration & Plugins
       'markdownlint', -- Linter/Formatter for Markdown
       'prettier', -- Formatter for YAML, Markdown, JSON, HTML, CSS, JS, and etc.
       'clang-format', -- Formatter for C/C++, Java, JS, JSON, Protobuf, and etc.
+      'shfmt', -- Bash formatter
     })
     require('mason-tool-installer').setup { ensure_installed = ensure_installed }
 

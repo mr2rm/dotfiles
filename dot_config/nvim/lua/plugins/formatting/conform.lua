@@ -27,6 +27,9 @@ return { -- Autoformat
       -- Lua
       lua = { 'stylua' },
 
+      -- Bash
+      sh = { 'shfmt' },
+
       -- Python
       python = { 'ruff_organize_imports', 'ruff_format' },
 
