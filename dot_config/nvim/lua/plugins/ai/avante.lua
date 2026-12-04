@@ -144,7 +144,7 @@ return {
       },
     },
     behaviour = {
-      auto_approve_tool_permissions = false,
+      auto_approve_tool_permissions = true,
       confirmation_ui_style = 'popup',
     },
     system_prompt = function() -- ensures LLM always has latest MCP server state
