@@ -4,8 +4,8 @@ return { -- MCP client to integrate MCP servers
   dependencies = {
     'nvim-lua/plenary.nvim',
   },
-  -- Installs `mcp-hub` node binary globally
-  build = 'npm install -g mcp-hub@latest',
+  build = 'npm install -g mcp-hub@latest', -- Installs `mcp-hub` node binary globally
+  ---@class MCPHub.Config
   opts = {
     ui = {
       window = {
@@ -14,9 +14,12 @@ return { -- MCP client to integrate MCP servers
     },
     extensions = {
       avante = {
-        -- make /slash commands from MCP server prompts
-        make_slash_commands = true,
+        make_slash_commands = true, -- make /slash commands from MCP server prompts
       },
+    },
+    workspace = {
+      enabled = true, -- Enables workspace-specific hubs
+      look_for = { '.mcp.json', '.mcphub/servers.json' }, -- Files to search for (in order)
     },
   },
 }
