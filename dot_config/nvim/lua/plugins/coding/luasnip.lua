@@ -1,5 +1,5 @@
 return { -- Snippet Engine
-  'l3mon4d3/luasnip',
+  'L3MON4D3/LuaSnip',
   lazy = true,
   build = (function()
     -- build step is needed for regex support in snippets.
