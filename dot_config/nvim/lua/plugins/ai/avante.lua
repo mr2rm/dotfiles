@@ -42,7 +42,11 @@ return {
   ---@module 'avante'
   ---@type avante.Config
   opts = {
-    instructions_file = 'avante.md', -- contains specific instructions for your project
+    instructions_file = 'AGENTS.md', -- contains specific instructions for your project
+    rules = {
+      project_dir = '.avante/rules', -- Relative to project root or absolute path
+      global_dir = '~/.config/avante/rules', -- Absolute path
+    },
     provider = 'copilot-default',
     providers = {
       copilot = {
@@ -123,10 +127,6 @@ return {
         require('mcphub.extensions.avante').mcp_tool(),
       }
     end,
-    rules = {
-      project_dir = '.avante/rules', -- Relative to project root or absolute path
-      global_dir = '~/.config/avante/rules', -- Absolute path
-    },
     -- other configurations
     selector = {
       exclude_auto_select = { 'NvimTree' },
