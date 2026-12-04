@@ -161,8 +161,8 @@ return {
     selector = {
       exclude_auto_select = { 'NvimTree' },
     },
-    -- -- TODO: Disable built-in tools to rely on Neovim server and preventing duplication
-    -- -- https://github.com/yetone/avante.nvim/blob/main/lua/avante/llm_tools/init.lua
+    -- TODO: Disable built-in tools to rely on Neovim server and preventing duplication
+    -- https://github.com/yetone/avante.nvim/blob/main/lua/avante/llm_tools/init.lua
     -- disabled_tools = {
     --   'dispatch_agent',
     --   'glob',
@@ -206,7 +206,7 @@ return {
       function()
         require('avante.extensions.nvim_tree').add_file()
       end,
-      desc = 'Select file in NvimTree',
+      desc = 'avante: select file',
       ft = 'NvimTree',
     },
     {
@@ -214,8 +214,24 @@ return {
       function()
         require('avante.extensions.nvim_tree').remove_file()
       end,
-      desc = 'Deselect file in NvimTree',
+      desc = 'avante: deselect file',
       ft = 'NvimTree',
+    },
+    {
+      --[[ FIXME: Cannot switch back to `copilot-default` for some reason
+
+      Error executing vim.schedule lua callback: ...hare/nvim/lazy/avante.nvim/lua/avante/providers/init.lua:237: Failed to find provider: claude-code
+      stack traceback:
+          [C]: in function 'error'
+          ...hare/nvim/lazy/avante.nvim/lua/avante/providers/init.lua:148: in function '__index'
+          ...hare/nvim/lazy/avante.nvim/lua/avante/providers/init.lua:237: in function 'refresh'
+          ...hare/nvim/lazy/avante.nvim/lua/avante/model_selector.lua:125: in function 'on_select'
+          .../avante.nvim/lua/avante/ui/selector/providers/native.lua:51: in function 'cb'
+          ...ocal/share/nvim/lazy/dressing.nvim/lua/dressing/util.lua:206: in function <...ocal/share/nvim/lazy/dressing.nvim/lua/dressing/util.lua:202>
+      ]]
+      '<leader>ap',
+      '<cmd>AvanteSwitchProvider<cr>',
+      desc = 'avante: switch provider',
     },
   },
 }
