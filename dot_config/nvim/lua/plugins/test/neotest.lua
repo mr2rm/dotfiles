@@ -48,7 +48,7 @@ local function getVitestCommand(path)
   end
 
   -- NOTE: This is a workaround to support monorepo with Yarn workspaces and SDK (Yarn PnP)
-  if require('utils').is_yarn_pnp(gitRootPath) then
+  if require('utils').is_yarn_pnp() then
     return 'yarn exec vitest'
   end
 

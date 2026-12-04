@@ -10,15 +10,10 @@ return { -- Debugging support (requires language specific adapters)
       },
     },
     'thehamsta/nvim-dap-virtual-text',
-
-    -- Required dependency for nvim-dap-ui
-    'nvim-neotest/nvim-nio',
-
-    -- Installs the debug adapters for you
-    'mason-org/mason.nvim',
+    'nvim-neotest/nvim-nio', -- Required dependency for nvim-dap-ui
+    'mason-org/mason.nvim', -- Installs the debug adapters for you
     -- TODO: Can't use `mason-tool-installer.nvim` same as LSP?
     'jay-babu/mason-nvim-dap.nvim',
-
     -- Add your own debuggers here
     'mfussenegger/nvim-dap-python',
   },

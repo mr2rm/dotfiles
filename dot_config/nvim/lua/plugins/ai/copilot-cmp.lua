@@ -21,7 +21,7 @@ return {
           help = true,
         },
 
-        -- NOTE: By default `gpt-41-copilot` model is used for inline suggestions.
+        -- NOTE: By default `gpt-41-copilot` model is used for inline suggestions (`:Copilot model list` to see available models)
         -- https://docs.github.com/en/copilot/concepts/completions/code-suggestions#about-the-ai-model-used-for-copilot-inline-suggestions
         -- copilot_model = 'gpt-41-copilot',
       },
