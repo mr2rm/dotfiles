@@ -4,8 +4,8 @@ return {
   version = false,
   build = 'make',
   dependencies = {
-    'nvim-lua/plenary.nvim',
     'MunifTanjim/nui.nvim',
+    { 'ColinKennedy/mega.cmdparse', dependencies = { 'ColinKennedy/mega.logging' } },
     'ravitemer/mcphub.nvim',
     -- NOTE: Optional dependencies
     'echasnovski/mini.pick', -- for file_selector provider mini.pick
