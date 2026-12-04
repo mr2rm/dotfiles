@@ -49,6 +49,20 @@ return {
     },
     provider = 'copilot-default',
     providers = {
+      gemini = {
+        model = 'gemini-3-flash-preview',
+      },
+      ['gemini-default'] = {
+        __inherited_from = 'gemini',
+        model = 'gemini-3-flash-preview',
+        display_name = 'gemini-free/Default (gemini-3-flash-preview)',
+      },
+      ['gemini-general'] = {
+        __inherited_from = 'gemini',
+        model = 'gemini-3.1-flash-lite',
+        display_name = 'gemini-free/General (gemini-3.1-flash-lite)',
+      },
+
       copilot = {
         --[[ NOTE: Defaulted to `gpt-5-mini` as the best choice for everyday usage.
 
@@ -60,8 +74,6 @@ return {
         ]]
         model = 'gpt-5-mini',
       },
-
-      -- NOTE: Custom Copilot providers
       ['copilot-default'] = { -- chat, code explanation, edits, everyday debugging, general coding, writing
         __inherited_from = 'copilot',
         model = 'gpt-5-mini', -- reasoning, 400K context, 128K output
@@ -102,6 +114,24 @@ return {
         display_name = 'copilot-premium/Elite (claude-opus-4.6) [x3]',
         context_window = 128000,
         timeout = 90000,
+      },
+    },
+    acp_providers = {
+      ['claude-code'] = {
+        command = 'npx',
+        args = { '-y', '@agentclientprotocol/claude-agent-acp' },
+        env = {
+          NODE_NO_WARNINGS = '1',
+          ACP_PATH_TO_CLAUDE_CODE_EXECUTABLE = vim.fn.exepath 'claude',
+        },
+      },
+      ['codex'] = {
+        command = 'npx',
+        args = { '-y', '@agentclientprotocol/codex-acp' },
+        env = {
+          NODE_NO_WARNINGS = '1',
+          CODEX_PATH = vim.fn.exepath 'codex',
+        },
       },
     },
     windows = {
