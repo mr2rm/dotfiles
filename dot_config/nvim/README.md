@@ -313,6 +313,7 @@ sudo dnf install -y gcc make git ripgrep fd-find neovim
 - [ ] Undefined types in the configurations (e.g. `vim`)
 - [ ] Nested tables of Lazy plugins
 - [ ] Use Lazy `desc` attribute rather than comments
+- [ ] Codelens (`grx` - `vim.lsp.codelens.run()`)
 
 ### Plugins
 
@@ -331,13 +332,14 @@ sudo dnf install -y gcc make git ripgrep fd-find neovim
 - [-] ~Toggleterm (for Lazygit?, Lazydocker, terminal management)~
 - [x] Trouble
 - [x] CopilotChat
-- [ ] Neotest (remotely)
+- [x] Neotest (remotely)
 - [ ] Refactoring
 - [-] ~Undotree (telescope-undo.nvim)~
 - [x] Customize welcome page
 - [x] Add dictionary to check typos
 - [ ] Remote development inside container (https://github.com/amitds1997/remote-nvim.nvim)
 - [x] lazydev.nvim (replaces neodev.nvim)
+- [ ] Migrate from nvim-cmp to blink.cmp
 
 ### Git
 
@@ -390,7 +392,7 @@ sudo dnf install -y gcc make git ripgrep fd-find neovim
 - [x] Python: configure DAP
 - [x] Python: run debugger remotely in the container
 - [ ] Python: set keymaps (https://github.com/mfussenegger/nvim-dap-python#mappings)
-- [ ] Python: custom test runner? (e.g. inside container)
+- [x] Python: custom test runner? (e.g. inside container)
 - [ ] Javascript: configure DAP
 
 ### MCPHub
